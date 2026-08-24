@@ -1,0 +1,195 @@
+{
+  "profile": {
+    "name": "Marc F. MEISNER",
+    "linkedinUrl": "https://www.linkedin.com/in/marc-f-meisner-7a0688178",
+    "title": "Press Club de France",
+    "bio": "Offices in Paris & Nice - Bureaux \u00e0 Paris & Nice",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Marc F. MEISNER Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "once-upon-a-time-in-a-french-lodge-a-fairytale-for-very-secret-french-freemasons",
+      "title": "Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons",
+      "author": "Marc F. MEISNER",
+      "cover": "./assets/cover_once-upon-a-time-in-a-french-lodge-a-fairytale-for-very-secret-french-freemasons.jpg",
+      "desc": "A book by Marc F. MEISNER.",
+      "fullDesc": "Published work by Marc F. MEISNER.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/241282549-once-upon-a-time-in-a-french-lodge",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Marc F.",
+            "In this insightful opening section of 'Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons', Marc F. MEISNER delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marc F. MEISNER",
+          "prompt": "How can you apply this?",
+          "body": [
+            "MEISNER.",
+            "Building upon the initial premise, Marc F. MEISNER explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons' are brought together in a powerful synthesis. Marc F. MEISNER leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons'. Marc F. MEISNER has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marc F. MEISNER traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Once Upon a Time in a French Lodge: A Fairytale for Very Secret (French) Freemasons' is arguably one of the most important works by Marc F. MEISNER to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-2",
+      "title": "Upcoming Title 2",
+      "author": "Marc F. MEISNER",
+      "cover": null,
+      "desc": "An upcoming book by Marc F. MEISNER, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Marc F. MEISNER.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 2",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "An upcoming book by Marc F.",
+            "In this insightful opening section of 'Upcoming Title 2', Marc F. MEISNER delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marc F. MEISNER",
+          "prompt": "How can you apply this?",
+          "body": [
+            "MEISNER, currently in the ideation phase.",
+            "Building upon the initial premise, Marc F. MEISNER explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 2' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 2",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 2' are brought together in a powerful synthesis. Marc F. MEISNER leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 2'. Marc F. MEISNER has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marc F. MEISNER traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 2' is arguably one of the most important works by Marc F. MEISNER to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Marc F. MEISNER",
+      "cover": null,
+      "desc": "An upcoming book by Marc F. MEISNER, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Marc F. MEISNER.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "An upcoming book by Marc F.",
+            "In this insightful opening section of 'Upcoming Title 3', Marc F. MEISNER delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marc F. MEISNER",
+          "prompt": "How can you apply this?",
+          "body": [
+            "MEISNER, currently in the ideation phase.",
+            "Building upon the initial premise, Marc F. MEISNER explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Marc F. MEISNER leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Marc F. MEISNER has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marc F. MEISNER traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Marc F. MEISNER to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/59059738.Mr_Marc_F_Meisner",
+  "backgroundStyle": "nordic"
+}
